@@ -1,0 +1,98 @@
+.main {
+  font-family: 'Poppins', sans-serif;
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.area {
+  justify-content: space-around;
+  padding: 5%;
+  gap: 120px;
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+}
+
+.text p {
+  color: rgba(0,0,0,0.5);
+  width: 75%;
+  font-size: 1rem;
+  text-align: justify;
+}
+
+.text h1 {
+  font-weight: 400;
+  color: rgba(0,0,0,0.7);
+  font-size: 2rem;
+}
+
+.img_mobile {
+  display: none;
+  width: 80%;
+  height: auto;
+}
+
+.text1, .img1, .img_mobile {
+  animation: slideLeft 1.5s ease;
+}
+
+.text2, .img2 {
+  animation: slideRight 1.5s ease;
+}
+
+.img1, .img2, .img_mobile {
+  transition: all 0.5s ease;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.img1:hover, .img2:hover, .img_mobile:hover {
+  transform: scale(1.03);
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(-100px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(100px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@media screen and (max-width: 600px) {
+  .area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .text {
+    width: 100%;
+  }
+
+  .text p {
+    padding: 20px;
+    width: 100%;
+  }
+
+  .img_mobile {
+    display: block;
+  }
+
+  .img2 {
+    display: none;
+  }
+}
