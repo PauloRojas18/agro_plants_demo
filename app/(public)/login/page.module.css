@@ -5,6 +5,7 @@
   background-size: cover;
   background-position: center;
   justify-content: space-between;
+  align-items: center;
 }
 
 .total {
@@ -35,14 +36,15 @@
 }
 
 .demo_hint {
-  background: rgba(255,255,255,0.15);
-  backdrop-filter: blur(8px);
+  background: #fff; /* mais sólido */
+  backdrop-filter: blur(10px);
   border-radius: 10px;
   padding: 1rem 1.5rem;
-  color: white;
+  color: #2d3748; /* texto escuro agora */
   margin-top: 20px;
   font-size: 0.95rem;
-  border: 1px solid rgba(255,255,255,0.3);
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* leve profundidade */
 }
 
 .demo_hint p {
@@ -59,6 +61,7 @@
   box-shadow: 0 0 20px rgba(0,0,0,0.3);
   width: 100%;
   max-width: 390px;
+  gap: 20px;
 }
 
 .login_box h3 {
